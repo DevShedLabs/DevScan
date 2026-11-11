@@ -26,3 +26,5 @@ miasma-mini-shai-hulud-supply-chain-attack-packages.csv
 # Blocking test files
 package.json
 package-lock.json
+
+board.json
